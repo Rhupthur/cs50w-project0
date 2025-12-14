@@ -1,0 +1,155 @@
+/* Global styles */
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #202124;
+}
+
+/* Navigation bar styles */
+.nav {
+    padding: 16px 24px;
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.nav a {
+    margin-left: 16px;
+    text-decoration: none;
+    color: #1a0dab;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main content styles */
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+
+/* Logo styles */
+.logo {
+    margin-bottom: 20px;
+    font-size: 80px;
+    font-weight: bold;
+}
+.logo .g1, .g2 { color: #4285f4; }
+.logo .o1, .e { color: #ea4335; }
+.logo .o2 { color: #fbbc05; }
+.logo .l  { color: #34a853; }
+
+/* Search form styles */
+.search-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.search-box {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 8px 14px;
+}
+
+.search-box input[type="text"] {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.buttons input[type="submit"] {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    font-size: 14px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.buttons input[type="submit"]:hover {
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+    border: 1px solid #dadce0;
+}
+
+/* Advanced search page */
+.advanced-container {
+    max-width: 900px;
+    padding: 40px 60px;
+    margin-left: 40px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.advanced-title {
+    color: #d93025;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.advanced-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.advanced-label {
+    font-size: 13px;
+    flex: 0 0 260px;      /* texte fixe à gauche */
+}
+
+.advanced-label span {
+    font-weight: bold;
+}
+
+.advanced-input {
+    flex: 1;              /* la colonne input prend le reste */
+}
+
+.advanced-input input[type="text"] {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #d9d9d9;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+/* Bouton Advanced Search bleu / texte blanc */
+.advanced-actions {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.advanced-button {
+    background-color: #1a73e8;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 8px 16px;
+    border: 1px solid #1a73e8;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.advanced-button:hover {
+    background-color: #1669c1;
+}
